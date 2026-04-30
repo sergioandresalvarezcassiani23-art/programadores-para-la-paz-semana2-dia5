@@ -1,0 +1,36 @@
+Checklist de accesibilidad – Formulario Participa
+
+Nombre del estudiante: Sergio andres alvarez cassiani
+Fecha: 29 de abril del 2026 
+Nombre de la rama: Sergio_alvarez
+
+1. ¿El formulario tiene un título claro?
+Respuesta: Si, el titulo es "Formulario participa" es correcto y da en claro el objetivo de la clase 
+
+2. ¿El formulario explica para qué se usará la información?
+Respuesta: Si, en el apartado se describe que la informacion sera usada para organizacion y participacion comunitaria
+
+3. ¿Cada campo tiene un label o etiqueta visible?
+Respuesta: Si, cada campo tiene etiquetas y diseños sencillos totalmente visibles 
+
+4. ¿El lenguaje usado es sencillo y comprensible?
+Respuesta: Si, es sencillo y muy facil de comprender 
+
+5. ¿El formulario evita pedir datos innecesarios?
+Respuesta: Si, solo pide informacion basica y el correo es totalmente opcional 
+
+6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
+Respuesta: Si, el area del rectangulo de texto es eficaz para escribir respuestas
+
+7. ¿El formulario incluye una casilla o mensaje de consentimiento?
+Respuesta: Si, incluye un pequeño boton de consentimiento
+
+8. ¿El botón de envío tiene un texto claro?
+Respuesta: Si, el boton describe "Enviar participacion" 
+
+9. ¿La página se puede leer con facilidad?
+Respuesta: Si, tiene buen espacio y claridad lo que lo hace entendible 
+
+10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
+Respuesta: Mejoraría el diseño visual del formulario para que sea más atractivo y agradable para los ojos del visitante,
+
